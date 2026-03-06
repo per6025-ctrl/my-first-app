@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+    <form id="todo-form">
+      <div class="form-row">
+        <input type="text" id="todo-input" placeholder="할 일을 입력하세요..." autocomplete="off">
+        <input type="date" id="todo-date">
+        <button type="submit" id="add-btn">추가</button>
+      </div>
+    </form>
+
+    <div class="tabs">
+      <button type="button" class="tab active" data-tab="today">
+        오늘 <span class="tab-count" id="count-today">0</span>
+      </button>
+      <button type="button" class="tab" data-tab="week">
+        다음 주 <span class="tab-count" id="count-week">0</span>
+      </button>
+      <button type="button" class="tab" data-tab="done">
+        완료 <span class="tab-count" id="count-done">0</span>
+      </button>
+    </div>
+
+    <div class="tab-panel active" id="panel-today">
+      <ul class="todo-list" id="list-today"></ul>
+      <p class="panel-empty" id="empty-today">오늘 할 일이 없습니다</p>
+    </div>
+
+    <div class="tab-panel" id="panel-week">
+      <ul class="todo-list" id="list-week"></ul>
+      <p class="panel-empty" id="empty-week">다음 주 할 일이 없습니다</p>
+    </div>
+
+    <div class="tab-panel" id="panel-done">
+      <ul class="todo-list" id="list-done"></ul>
+      <p class="panel-empty" id="empty-done">완료된 할 일이 없습니다</p>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
